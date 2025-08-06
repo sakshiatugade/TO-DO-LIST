@@ -1,0 +1,40 @@
+body{
+    background-image: url(https://cdn.pixabay.com/photo/2025/06/28/15/10/beach-9685498_640.jpg);
+    background-size: cover;
+    color:rgb(255, 255, 255);
+    text-align: center;
+    margin-top: 80px;
+}
+.container{
+    background-color: rgba(0, 0, 0, 0.233);
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gainsboro;
+}
+
+input{
+
+    padding: 8px;
+    width: 70%;
+    margin-bottom: 10px;
+}
+button{
+    padding: 8px 12px;
+    cursor: pointer;
+    background-color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 4px;
+    color: aliceblue;
+}
+li{
+    list-style: none;
+}
+.container:hover{
+    transform: scale(1.1);
+}
+button:hover{
+ background-color: rgb(230, 230, 230);
+ color: black;
+}
